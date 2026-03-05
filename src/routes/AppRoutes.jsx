@@ -6,6 +6,7 @@ import NotesPage from "../pages/NotesPage";
 import PrivateRoute from "../components/PrivateRoute";
 import ForgotPassword from "../pages/ForgotPassword";
 import ResetPassword from "../pages/ResetPassword";
+import DemoMidtransPage from "../pages/DemoMidtransPage";
 
 export default function AppRoutes() {
   return (
@@ -16,6 +17,7 @@ export default function AppRoutes() {
       <Route path="/notes" element={<PrivateRoute><NotesPage /></PrivateRoute>} />
       <Route path="/forgot-password" element={<ForgotPassword />} />
       <Route path="/reset-password/:token" element={<ResetPassword />} />
+      <Route path="/demo-midtrans" element={<DemoMidtransPage />} />
       <Route path="*" element={<h1>404 Not Found</h1>} />
     </Routes>
   );
